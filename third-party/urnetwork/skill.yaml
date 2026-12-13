@@ -1,0 +1,5 @@
+name: urnetwork
+description: Route traffic through URnetwork — private HTTPS proxy egress from a specific country, region, city, or single provider. Official skill, MPL-2.0.
+version: 1.0.0
+source: https://github.com/urnetwork/skill
+license: MPL-2.0

@@ -1,0 +1,5 @@
+name: video-replication
+title: Video Replication
+description: Reverse-engineer a reference short video into executable Muse Video prompts — measure hard numbers with ffmpeg, read coordinates on a 10% grid, pick a template by shot type, and avoid the five tested Muse pitfalls.
+category: "Work and knowledge"
+include_in_prompt: false

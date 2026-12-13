@@ -1,0 +1,5 @@
+name: "last30days"
+title: "Last 30 Days Research"
+description: "Research the last 30 days across Reddit, X, YouTube, Hacker News, GitHub, arXiv and more, and synthesize a sourced report. Free sources work without a key; browser-cookie access is off by default and needs the user's explicit consent each time."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "memory-curator"
+title: "Memory Curator"
+description: "Organize the assistant's long-term memory: normalize scattered memories into timestamped facts, classify by reuse scenario, mark outdated information, and maintain the MEMORY.md routing table."
+category: "Work and knowledge"
+include_in_prompt: false

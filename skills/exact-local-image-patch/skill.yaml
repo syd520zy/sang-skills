@@ -1,0 +1,24 @@
+name: exact_local_image_patch
+title: Exact Local Image Patch
+description: Patch a small region of a supplied image while keeping its exact dimensions and every untouched pixel unchanged, for local cleanup and text restoration tasks.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-01a264b6-fd97
+  - ebacfa5a
+  - 901771f7
+  - 46a8bc60
+  - bfe0b3a4
+  - 852ad9f8
+  measurement:
+    proxy_metric_id: first_delivery_acceptance_rate_on_local_image_patch_tasks
+    success_criterion: Over the window, at least 3 local image patch tasks occur and at least 80 percent are accepted on first delivery with zero dimension mismatches and no user correction about untouched areas or deformed text. Fewer than 3 tasks is insufficient evidence, not failure.
+    window_days: 30
+  needs_review: false
+  rationale: 'A batch of about 11 supplied images on 2026-12-11 asked for a small bottom corner element removed with every other pixel and the dimensions kept. One attempt left residue and deformed redrawn text (assistant-msg-01a264b6-fd97), and the user then re-sent images with stricter exact dimension local inpaint instructions (ebacfa5a at 1080x614, 901771f7 at 600x410) and further corrections restoring exact punctuation in underlying text (46a8bc60, bfe0b3a4). Skill search found no existing exact local patch skill, only product photo polish and image search. This skill codifies the winning mechanism from those transcripts: programmatic local patching instead of generative redraw, glyph reconstruction from clean instances, lossless save, and dimension plus outside mask diff verification before delivery. Other surfaces checked and left alone: 0 failed cron runs, 37 tool failures in chunk 3 carry tool names only with no error detail to ground a mechanism, suppressed handoff candidates are objective policy rather than skill content, and the single prototype delivery miss is already recorded in alignment.'
+  review_after: 2027-01-10T18:51:11.888102+00:00
+  reviewed_at: 2026-12-11T18:51:11.888102+00:00
+  run_id: sirun_2a9cb9c7e5df4f68b555106e2e046c91

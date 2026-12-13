@@ -1,0 +1,5 @@
+name: "x-post-reader"
+title: "X Post Reader"
+description: "Read and browse X/Twitter without login or an API key: read a post, unroll threads, read replies, list a user's timeline, followers and following, see trending topics, and search posts."
+category: "Work and knowledge"
+include_in_prompt: false

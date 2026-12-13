@@ -1,0 +1,5 @@
+name: "nuwa-skill"
+title: "Nuwa - Distill a Person's Thinking into a Skill"
+description: "Distill a public figure's thinking into a runnable skill: research first-hand material, extract mental models, moves and voice, then validate. Triggers: distill someone, nuwa, create a person perspective skill."
+category: "Work and knowledge"
+include_in_prompt: false

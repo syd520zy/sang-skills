@@ -1,0 +1,5 @@
+name: "animated-short-film"
+title: "Animated Short Film"
+description: "Make a 2D animated short film end to end on Muse: collect requirements, character sheets, story bible, keyframes, mega prompts per scene, generate video, make voiceover, and assemble with ffmpeg into MP4."
+category: "Work and knowledge"
+include_in_prompt: false

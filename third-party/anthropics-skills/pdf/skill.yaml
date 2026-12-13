@@ -1,0 +1,8 @@
+name: pdf
+title: PDF
+description: Use this skill whenever the user wants to do anything with PDF files.
+  This includes reading or extracting text/tables from PDFs, combining or merging
+  multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks,
+  creating new PDFs, filling PDF forms, encrypting/decrypting PDFs,...
+category: Work and knowledge
+include_in_prompt: false

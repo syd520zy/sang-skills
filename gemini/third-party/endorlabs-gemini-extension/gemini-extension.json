@@ -1,0 +1,15 @@
+{
+  "name": "Endor-Labs-Code-Security",
+  "version": "1.0.0",
+  "mcpServers": {
+    "endor-labs": {
+      "command": "npx",
+      "args": ["-y", "endorctl", "ai-tools", "mcp-server"]
+    }
+  },
+  "contextFiles": [
+    {
+      "path": "ENDORLABS_CONTEXT.md"
+    }
+  ]
+}

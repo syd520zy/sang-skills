@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Local Claude Code project settings
+.claude/settings.local.json
+
+# Local private instructions (public maintainer rules live in AGENTS.md)
+CLAUDE.md
+
+# …except eval fixtures: those CLAUDE.md files are test material, not secrets
+!tests/evals/**/CLAUDE.md
+
+__pycache__/
+*.pyc

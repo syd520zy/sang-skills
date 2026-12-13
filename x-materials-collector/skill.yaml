@@ -1,0 +1,6 @@
+name: x-materials-collector
+title: X 素材搜集存档
+description: 每天三轮搜集泛 AI 素材（羊毛/Skill/热点/收藏类/精帖链接集）并分类存档，去重与核验走本地脚本，每 3 天复盘收窄范围。
+category: "Work and knowledge"
+include_in_prompt: false
+version: 0.1.0

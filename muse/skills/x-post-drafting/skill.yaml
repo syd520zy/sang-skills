@@ -1,0 +1,3 @@
+name: x-post-drafting
+description: X 文稿生成：短帖（钩子首行+三行说清+风险一句，0-1张配图）与 Article 长文（数字标题+痛点开头+先给结论+分类正文+避坑段，严格5:2封面+2-3张配图）
+include_in_prompt: false

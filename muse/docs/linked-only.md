@@ -17,12 +17,92 @@ remotion-create / remotion-markup / remotion-render / remotion-captions / remoti
 免登录读 X（读帖/评论/搜索/趋势），MIT 许可。
 来源：https://github.com/Jonnyhlkw/muse-xkit
 
-## Muse Skill Collection（293 个技能合集，10 个主题包）
+## Muse Skill Collection 中只给链接的技能（52 个）
 
-来源：https://github.com/muse-skill-collection/muse-skills-collection（Releases 里按主题打包下载，仓库本体只有 README）
+来源合集：https://github.com/muse-skill-collection/muse-skills-collection（Releases v1.0.0）。合集中许可证为 MIT / Apache-2.0 的 229 个已整份收录到 [`../third-party/muse-skill-collection/`](../third-party/muse-skill-collection/)；以下 52 个因无许可证声明、许可证不适合再分发或体积过大，只贴原仓库链接，不复制文件：
 
-一批源自 Claude Skill、适配到 Muse 格式的合集：Design 23、Marketing 60、Knowledge and formats 35、Coding/engineering/testing/security 44、Muse adaptations 6、Art/image/video/audio 32、Social media and content 34、Agent autonomy 28、Business and finance 14、Data/home/developer/productivity 17。
+### Agent 自治（5 个）
 
-与本站定位最相关的包：Art/image/video/audio、Social media and content、Agent autonomy。Marketing / Design 包与已同步的 marketingskills、anthropics-skills 大概率有重叠，挑选时注意去重。
+- [agent-evals-and-tracing](https://github.com/sebduffy-prog/sebduffy) — Seb Duffy (repo owner: sebduffy-prog)，无许可证声明
+- [character-consistency](https://github.com/kilomene/social-agent) — kilomene (repo owner)，无许可证声明
+- [generative-agent-architecture](https://github.com/sebduffy-prog/sebduffy) — Seb Duffy (repo owner: sebduffy-prog)，无许可证声明
+- [goal-loop](https://github.com/dusopp/skills) — dusopp (repo owner)，无许可证声明
+- [unit-based-agent-semi-cascaded-full-duplex](https://github.com/ndpvt-web/arxiv-claude-skills) — ndpvt-web (repo owner)，无许可证声明
 
-为什么只给链接不复制：合集自述多数为 MIT / Apache-2.0，但 51 个技能在源仓库无许可证声明，另有 9 个 CC-BY-SA-4.0、1 个 AGPL-3.0、1 个 Sustainable Use License（非商用）；逐个技能的作者与许可证只写在各包内的 attribution 文件里。未逐个核实原作者与许可证前不整份复制；要采用某个技能时，先查包内 attribution 追溯原仓库，许可证明确（MIT / Apache-2.0 等）再复制并保留 LICENSE，无许可证的只链接。含凭据读取、Cookie 粘贴、自动发布、绕反爬的技能不采用。
+### 艺术/图片/视频/音频（2 个）
+
+- [interactive-3d-web](https://github.com/washingtoneimae-dot/agent) — washingtoneimae-dot (repo owner)，无许可证声明
+- [photography-ai](https://github.com/marktantongco/ai-skills-library) — Mark Tantongco (repo owner: marktantongco)，无许可证声明
+
+### 商业与金融（2 个）
+
+- [airbnb-str-listing-optimizer](https://github.com/Lord1Egypt/RA-Skills) — Lord1Egypt (repo owner)，无许可证声明
+- [analyzing-hospitality-investments](https://github.com/lev-os/agents) — lev-os (repo owner)，无许可证声明
+
+### 编程/工程/测试/安全（14 个）
+
+- [agentic-actions-auditor](https://github.com/trailofbits/skills) — Trail of Bits (repo owner: trailofbits)，CC-BY-SA-4.0
+- [audit-context-building](https://github.com/trailofbits/skills) — Trail of Bits (repo owner: trailofbits)，CC-BY-SA-4.0
+- [claude-api](https://github.com/anthropics/skills) — Anthropic (repo owner: anthropics)，体积约 1.9MB 过大
+- [composition-patterns](https://github.com/vercel-labs/agent-skills) — Vercel (repo owner: vercel-labs)，无许可证声明
+- [constant-time-analysis](https://github.com/trailofbits/skills) — Trail of Bits (repo owner: trailofbits)，CC-BY-SA-4.0
+- [differential-review](https://github.com/trailofbits/skills) — Trail of Bits (repo owner: trailofbits)，CC-BY-SA-4.0
+- [modern-cpp](https://github.com/trailofbits/skills) — Trail of Bits (repo owner: trailofbits)，CC-BY-SA-4.0
+- [modern-python](https://github.com/trailofbits/skills) — Trail of Bits (repo owner: trailofbits)，CC-BY-SA-4.0
+- [property-based-testing](https://github.com/trailofbits/skills) — Trail of Bits (repo owner: trailofbits)，CC-BY-SA-4.0
+- [react-best-practices](https://github.com/vercel-labs/agent-skills) — Vercel (repo owner: vercel-labs)，无许可证声明
+- [react-native-guidelines](https://github.com/vercel-labs/agent-skills) — Vercel (repo owner: vercel-labs)，无许可证声明
+- [react-view-transitions](https://github.com/vercel-labs/agent-skills) — Vercel (repo owner: vercel-labs)，无许可证声明
+- [supply-chain-risk-auditor](https://github.com/trailofbits/skills) — Trail of Bits (repo owner: trailofbits)，CC-BY-SA-4.0
+- [yara-authoring](https://github.com/trailofbits/skills) — Trail of Bits (repo owner: trailofbits)，CC-BY-SA-4.0
+
+### 数据/家居/开发/效率（8 个）
+
+- [arduino-maker](https://github.com/ADAM-0S/wayland-m3ta-0s) — ADAM-0S (repo owner)，AGPL-3.0
+- [chef-assistant](https://github.com/lyndonkl/claude) — Lyndon KL (repo owner: lyndonkl)，无许可证声明
+- [decision-matrix](https://github.com/lyndonkl/claude) — Lyndon KL (repo owner: lyndonkl)，无许可证声明
+- [garden](https://github.com/avlihachev/claude-skill-garden) — avlihachev (repo owner)，无许可证声明
+- [geospatial-and-cartographic-visualization](https://github.com/openai/plugins) — OpenAI (repo owner: openai)，无许可证声明
+- [git-master](https://github.com/code-yeongyu/oh-my-openagent) — code-yeongyu (repo owner)，Sustainable Use License（非商用）
+- [home-organizer](https://github.com/zeroes-ones/Skills) — zeroes-ones (repo owner)，无许可证声明
+- [reviews-retros-reflection](https://github.com/lyndonkl/claude) — Lyndon KL (repo owner: lyndonkl)，无许可证声明
+
+### 设计（2 个）
+
+- design-mobile-apps — Sleek (organisation name as recorded in the Round 1 notes)，无许可证声明
+- ui-taste — Uizze (organisation name as recorded in the skill itself)，无许可证声明
+
+### 知识与格式（12 个）
+
+- analyze-project — Rigorpilot (author name as recorded in the Round 1 notes)，无许可证声明
+- [changelog-generator](https://github.com/ComposioHQ/awesome-claude-skills) — Composio (repo owner: ComposioHQ)，无许可证声明
+- [content-research-writer](https://github.com/ComposioHQ/awesome-claude-skills) — Composio (repo owner: ComposioHQ)，无许可证声明
+- csv-data-summarizer — Original author not recorded，无许可证声明
+- d3-viz — Original author not recorded，无许可证声明
+- [doc-coauthoring](https://github.com/anthropics/skills) — Anthropic (repo owner: anthropics)，无许可证声明
+- [domain-name-brainstormer](https://github.com/ComposioHQ/awesome-claude-skills) — Composio (repo owner: ComposioHQ)，无许可证声明
+- [family-history-research](https://github.com/ComposioHQ/awesome-claude-skills) — Composio (repo owner: ComposioHQ)，无许可证声明
+- [kaizen](https://github.com/ComposioHQ/awesome-claude-skills) — Composio (repo owner: ComposioHQ)，无许可证声明
+- [lead-research-assistant](https://github.com/ComposioHQ/awesome-claude-skills) — Composio (repo owner: ComposioHQ)，无许可证声明
+- [raffle-winner-picker](https://github.com/ComposioHQ/awesome-claude-skills) — Composio (repo owner: ComposioHQ)，无许可证声明
+- ship-learn-next — Original author not recorded，无许可证声明
+
+### 营销（1 个）
+
+- [book-marketing](https://github.com/jwynia/agent-skills) — jwynia (repo owner)，无许可证声明
+
+### Muse 适配（1 个）
+
+- [remotion-best-practices](https://github.com/remotion-dev/skills) — Remotion (repo owner: remotion-dev)，无许可证声明
+
+### 社媒与内容（5 个）
+
+- [ai-video-to-shorts-repurposing-engine](https://github.com/VisualxIntelligence/skills) — VisualxIntelligence (repo owner)，无许可证声明
+- [content-atomizer](https://github.com/jpiece3/routeflo-landing) — jpiece3 (repo owner)，无许可证声明
+- [newsletter-writer](https://skillmd.com/skills/slipcast-dev/newsletter-writer) — slipcast-dev (repo owner)，无许可证声明
+- [social-thread-creator](https://github.com/r3d3y3s79/joseph-skills) — r3d3y3s79 (repo owner)，无许可证声明
+- [youtube-scripts](https://github.com/astdeniss/business-skills) — astDeniss (repo owner)，无许可证声明
+
+### 与本仓库已有技能重复、未重复复制（12 个）
+
+frontend-design、theme-factory、skill-creator、copywriting、cro、emails、product-marketing、seo-audit、social、algorithmic-art、canvas-design、mcp-builder（已分别收录在 `third-party/anthropics-skills/` 与 `third-party/marketingskills/`）。
